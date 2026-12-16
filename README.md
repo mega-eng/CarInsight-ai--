@@ -5,9 +5,9 @@
 
 Unlike approaches that require manually supplied vehicle details, **the core pricing model uses vehicle photos without make, model, year, or mileage as prediction inputs**. It applies computer vision to visual information and estimates a price in Saudi Riyals (SAR).
 
-🌐 **[Launch CarInsight AI](https://reserved-justice-unified-brokers.trycloudflare.com/)** · **[View Source Code](https://github.com/mega-eng/car-PRICE-BY-AI)**
+🌐 **[Launch CarInsight AI](https://hamoud5-carinsight-ai.hf.space)** · **[View Source Code](https://github.com/mega-eng/car-PRICE-BY-AI)**
 
-> **Demo availability:** The demo runs on a personal machine and may be slow or offline. The temporary hosting URL can change when the session restarts. Uploaded images are processed by the machine hosting the demo; avoid uploading private or sensitive images.
+> **Demo availability:** The demo is hosted for free on Hugging Face Spaces (ZeroGPU). It sleeps when unused, so the first visit may take longer, and each visitor has a daily usage limit. Uploaded images are processed on the Space; avoid uploading private or sensitive images.
 
 ---
 
@@ -68,7 +68,7 @@ The figures above describe the reported project dataset and evaluation. The READ
 
 - Python
 - PyTorch
-- Cloudflare Tunnel
+- Hugging Face Spaces (ZeroGPU)
 - DINOv2
 - CLIP
 - Gradio
