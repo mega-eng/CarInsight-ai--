@@ -13,7 +13,7 @@
 | `notebooks/` | دفتر Colab لإعادة التدريب |
 
 ## تجربة التطبيق مباشرة
-[افتح CarInsight AI على Gradio](https://a44cf3ff34de81772a.gradio.live/)
+[افتح CarInsight AI](https://hamoud5-carinsight-ai.hf.space)
 
 ## الموقع والنشر
 
