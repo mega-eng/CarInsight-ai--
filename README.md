@@ -7,7 +7,9 @@ Unlike approaches that require manually supplied vehicle details, **the core pri
 
 🌐 **[Launch CarInsight AI](https://hamoud5-carinsight-ai.hf.space)** · **[View Source Code](https://github.com/mega-eng/car-PRICE-BY-AI)**
 
-![CarInsight AI interface](docs/screenshots/carinsight-ui.jpg)
+| Interface | Example estimate (2 photos of a 2021 Camry) |
+|---|---|
+| ![CarInsight AI interface](docs/screenshots/carinsight-ui.jpg) | ![Example price estimate](docs/screenshots/carinsight-result.jpg) |
 
 > **Demo availability:** The demo is hosted for free on Hugging Face Spaces (ZeroGPU). It sleeps when unused, so the first visit may take longer, and each visitor has a daily usage limit. Uploaded images are processed on the Space; avoid uploading private or sensitive images.
 
